@@ -2,8 +2,9 @@ Welcome to the Sanatana.Notifications wiki!
 
 ## What is Sanatana.Notifications?<br/>
 -It is a pipeline that receives event data to construct and send dispatches to subscribers.<br/>
--Can be embedded as a library to existing application or run hosted as service.<br/>
 -Supported types of dispatches are Email, SMS, mobile push notification, stored in database notification, http calls, you name it. Any type can be supported as extension.<br/>
+-Can be embedded as a library to existing application or run hosted as service.<br/>
+-NET standard 2.0 version, so it can be used in both NET environments: Full, Core.<br/>
 
 ## Database structure
 Sanatana.Notifications provide following database structure:<br/>
