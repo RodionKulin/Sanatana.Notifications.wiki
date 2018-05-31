@@ -10,3 +10,10 @@ To configure Sanatana.Notifications Sender and start monitoring events follow th
 -[Dependency injection](https://github.com/RodionKulin/Sanatana.Notifications/wiki/Configuration.-Dependency-injection.)<br/>
 -[EventSettings](https://github.com/RodionKulin/Sanatana.Notifications/wiki/Configuration.-EventSettings.)<br/>
 -[Templates](https://github.com/RodionKulin/Sanatana.Notifications/wiki/Configuration.-DispatchTemplates)<br/>
+
+## End to end configured demo<br/>
+To check out configured examples run following projects:<br/>
+-Sender Server that runs WCF host from console application to receive events and send dispatches.<br/>
+https://github.com/RodionKulin/Sanatana.Notifications/tree/master/Sanatana.Notifications.Demo.Sender<br/>
+-Client application that triggers notifications remotely from different console application.<br/>
+https://github.com/RodionKulin/Sanatana.Notifications/tree/master/Sanatana.Notifications.Demo.Client<br/>
