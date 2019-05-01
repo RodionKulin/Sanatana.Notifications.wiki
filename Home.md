@@ -14,7 +14,7 @@ Sanatana.Notifications provide following database structure:<br/>
 -Events and dispatches queued to send;
 
 ## Configuration
-To configure Sanatana.Notifications Sender and start monitoring events follow these guides:<br/>
+To configure Sanatana.Notifications Sender and start receiving events follow these guides:<br/>
 -[Dependency injection](https://github.com/RodionKulin/Sanatana.Notifications/wiki/Configuration.-Dependency-injection.)<br/>
 -[EventSettings](https://github.com/RodionKulin/Sanatana.Notifications/wiki/Configuration.-EventSettings.)<br/>
 -[Templates](https://github.com/RodionKulin/Sanatana.Notifications/wiki/Configuration.-DispatchTemplates)<br/>
