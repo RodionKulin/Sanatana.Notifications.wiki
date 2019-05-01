@@ -5,6 +5,7 @@ Welcome to the Sanatana.Notifications wiki!
 -Supported types of dispatches are Email, SMS, mobile push notification, stored in database notification, http call, you name it. Any type can be supported as extension.<br/>
 -Can be embedded as a library to existing application or run hosted as a service.<br/>
 -NET standard 2.0 version, so it can be used in both NET environments: Full, Core.<br/>
+-Available on nuget https://www.nuget.org/packages/Sanatana.Notifications/
 
 ## Database structure
 Sanatana.Notifications provide following database structure:<br/>
