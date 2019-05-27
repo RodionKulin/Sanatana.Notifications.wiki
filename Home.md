@@ -1,17 +1,15 @@
-Welcome to the Sanatana.Notifications wiki!
-
 ## What is Sanatana.Notifications?<br/>
--It is a pipeline that receives event data to construct and send dispatches to subscribers.<br/>
--Supported types of dispatches are Email, SMS, mobile push notification, stored in database notification, http call, you name it. Any type can be supported as extension.<br/>
+-It is a backend C# library to send various type of notifications. It uses a pipeline that receives event data to construct and send dispatches to subscribers.<br/>
+-Supported types of dispatches are Email, SMS, stored in database notification, http call, you name it. Any custom type can be supported as extension.<br/>
 -Can be embedded as a library to existing application or run hosted as a service.<br/>
--NET standard 2.0 version, so it can be used in both NET environments: Full, Core.<br/>
+-NET standard 2.0 version, so it can be used in both NET versions: Full, Core.<br/>
 -Available on nuget https://www.nuget.org/packages/Sanatana.Notifications/
 
 ## Database structure
 Sanatana.Notifications provide following database structure:<br/>
 -Subscribers settings;<br/>
 -Templates used to create dispatches;<br/>
--Events and dispatches queued to send;
+-Events and dispatches queued to send.
 
 ## Configuration
 To configure Sanatana.Notifications Sender and start receiving events follow these guides:<br/>
